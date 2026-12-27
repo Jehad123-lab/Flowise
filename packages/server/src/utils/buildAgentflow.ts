@@ -1137,7 +1137,8 @@ const executeNode = async ({
             apiMessageId,
             chatHistory,
             runtimeChatHistoryLength: Math.max(0, runtimeChatHistory.length - 1),
-            state: updatedState
+            state: updatedState,
+            overrideConfig: apiOverrideStatus ? overrideConfig : undefined
         }
         if (
             iterationContext &&
